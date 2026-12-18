@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pink West</title>
+
+    <link rel="stylesheet" href="./css/style.css?v=5">
+    <link rel="stylesheet" href="./css/rotina.css?v=5">
+
+    <script src="./js/app.js?v=5" defer></script>
+    <script src="./js/rotina.js?v=5" defer></script>
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header>
+            <h1>PINK WEST<span>.</span></h1>
+            <p>THE PINK ERA</p>
+        </header>
+
+        <div class="display-case">
+            <div class="lcd">
+                <img
+                    id="screen"
+                    width="128"
+                    height="128"
+                    alt="Pink West"
+                >
+            </div>
+        </div>
+
+        <div class="connection">
+            <span></span>
+            <span>Modo demonstração · ESP32 desconectado</span>
+        </div>
+
+        <div class="controls">
+
+            <button data-action="feed">
+                <span>♨</span>
+                Alimentar
+            </button>
+
+            <button data-action="play">
+                <span>✦</span>
+                Brincar
+            </button>
+
+            <button data-action="sleep" id="sleep">
+                <span>☾</span>
+                <span id="sleepText">Dormir</span>
+            </button>
+
+            <button data-action="affection">
+                <span>♡</span>
+                Carinho
+            </button>
+
+        </div>
+
+        <p class="resolution">
+            128 × 128 px · Display virtual
+        </p>
+
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,250 @@
+:root {
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #7c2b50;
+    background: #fff1f7;
+    --main: #be487d;
+    --ink: #5e2142
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    min-height: 100svh;
+    background: radial-gradient(circle at 50% 25%, #ffd8ea 0, #fff1f7 54%, #fdf7fa 100%);
+    padding: 24px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.app {
+    width: min(100%, 440px);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px
+}
+
+header {
+    margin-bottom: 5px
+}
+
+header h1 {
+    font-size: clamp(30px, 7vw, 46px);
+    font-weight: 950;
+    letter-spacing: -2.8px;
+    margin: 0;
+    line-height: 1;
+    color: #a42b64
+}
+
+header h1 span {
+    color: #f183b7
+}
+
+header p {
+    margin: 5px 0 0;
+    font-weight: 800;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #ae6487
+}
+
+.display-case {
+    width: min(100%, 404px);
+    padding: 10px;
+    background: #382633;
+    border: 2px solid #4b3444;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px #a23b7130, inset 0 2px 2px #fff2;
+    overflow: hidden
+}
+
+.lcd {
+    width: 100%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    background: #fbb5d5;
+    border-radius: 6px
+}
+
+.lcd img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    image-rendering: pixelated;
+    user-select: none;
+    touch-action: manipulation
+}
+
+.connection {
+    font-size: 11px;
+    color: #965d7a;
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    justify-content: center
+}
+
+.connection span:first-child {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #ba9ead;
+    flex-shrink: 0
+}
+
+.controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    width: 100%;
+    max-width: 404px
+}
+
+.controls button {
+    font: inherit;
+    background: #fff8fc;
+    border: 1px solid #eec8db;
+    color: #883457;
+    border-radius: 13px;
+    min-width: 0;
+    min-height: 64px;
+    padding: 7px 2px;
+    font-size: 11px;
+    font-weight: 750;
+    box-shadow: 0 3px 0 #e7bdcf;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    cursor: pointer;
+    transition: transform .16s, background .16s
+}
+
+.controls button>span:first-child {
+    font-size: 24px;
+    color: #cf548a;
+    line-height: 1.1
+}
+
+.controls button:hover {
+    background: #ffe1ed;
+    transform: translateY(-2px)
+}
+
+.controls button:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #e7bdcf
+}
+
+.controls button:focus-visible {
+    outline: 3px solid #c83f78;
+    outline-offset: 3px
+}
+
+.resolution {
+    color: #9e708a;
+    font-size: 11px;
+    margin: 0
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0
+}
+
+@media(max-width:420px) {
+    body {
+        padding: 22px 15px
+    }
+
+    .app {
+        gap: 14px
+    }
+
+    .display-case {
+        width: 100%;
+        max-width: 340px;
+        padding: 8px
+    }
+
+    .controls {
+        max-width: 340px;
+        gap: 6px
+    }
+
+    .controls button {
+        font-size: 10px;
+        min-height: 60px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    * {
+        transition: none !important
+    }
+}
+.display-case {
+    position: relative;
+    isolation: isolate;
+    overflow: visible;
+    margin: 12px 0;
+}
+
+.pixel-transition {
+    position: absolute;
+    inset: -28px;
+    width: calc(100% + 56px);
+    height: calc(100% + 56px);
+    z-index: 3;
+    pointer-events: none;
+    image-rendering: pixelated;
+    animation: pixelIn 0.7s ease-out;
+}
+
+@keyframes pixelIn {
+    from {
+        opacity: 0;
+        transform: scale(0.94);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+body {
+    overflow-x: hidden;
+}
+.display-case {
+    position: relative;
+    overflow: visible !important;
+}
+
+.pixel-transition {
+    position: absolute;
+    inset: -28px;
+    width: calc(100% + 56px);
+    height: calc(100% + 56px);
+    z-index: 10;
+    opacity: 1;
+    display: block;
+    pointer-events: none;
+}

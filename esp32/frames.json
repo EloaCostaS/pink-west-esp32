@@ -1,0 +1,45 @@
+{
+  "width": 128,
+  "height": 128,
+  "format": "RGB565",
+  "byteOrder": "little-endian",
+  "frameMs": 520,
+  "states": {
+    "happy": [
+      "happy-0.rgb565",
+      "happy-1.rgb565"
+    ],
+    "fed": [
+      "fed-0.rgb565",
+      "fed-1.rgb565"
+    ],
+    "excited": [
+      "excited-0.rgb565",
+      "excited-1.rgb565"
+    ],
+    "sleeping": [
+      "sleeping-0.rgb565",
+      "sleeping-1.rgb565"
+    ],
+    "hungry": [
+      "hungry-0.rgb565",
+      "hungry-1.rgb565"
+    ],
+    "sad": [
+      "sad-0.rgb565",
+      "sad-1.rgb565"
+    ],
+    "affection": [
+      "affection-0.rgb565",
+      "affection-1.rgb565"
+    ],
+    "listening": [
+      "listening-0.rgb565",
+      "listening-1.rgb565"
+    ],
+    "talking": [
+      "talking-0.rgb565",
+      "talking-1.rgb565"
+    ]
+  }
+}
